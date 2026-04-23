@@ -1,0 +1,20 @@
+.errorInfo {
+  margin: 60px auto;
+  width: 580px;
+  text-align: center;
+
+  h2 {
+    font-size: 28px;
+    font-weight: 700;
+  }
+
+  p {
+    font-size: 32px;
+  }
+}
+
+.content__top {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+}

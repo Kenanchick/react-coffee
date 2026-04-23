@@ -1,0 +1,31 @@
+.categories {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.categories ul {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.item {
+  background: #f3f3f3;
+  padding: 10px 20px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s;
+  width: fit-content;
+}
+
+.categories li:hover {
+  background: #e0e0e0;
+}
+
+.active {
+  background: #282828 !important;
+  color: #fff;
+}

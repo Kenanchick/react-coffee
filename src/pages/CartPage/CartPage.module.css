@@ -1,0 +1,313 @@
+.content {
+  margin: 0 auto;
+  padding: 100px;
+}
+
+.content {
+  padding: 40px 0 80px;
+  background: #ffffff;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.cart {
+  width: 100%;
+}
+
+.cartTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #f4f4f4;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+  color: #181818;
+}
+
+.cartIcon {
+  font-size: 26px;
+  line-height: 1;
+}
+
+.clearBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: transparent;
+  color: #b6b6b6;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.clearBtn:hover {
+  color: #8d8d8d;
+}
+
+.trashIcon {
+  font-size: 15px;
+}
+
+.items {
+  display: flex;
+  flex-direction: column;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 26px 0;
+  border-bottom: 1px solid #f4f4f4;
+}
+
+.itemInfo {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-width: 340px;
+}
+
+.itemImage {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.itemText {
+  display: flex;
+  flex-direction: column;
+}
+
+.itemTitle {
+  margin: 0 0 6px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #181818;
+}
+
+.itemDesc {
+  margin: 0;
+  font-size: 18px;
+  color: #8d8d8d;
+}
+
+.itemActions {
+  display: flex;
+  align-items: center;
+  gap: 70px;
+}
+
+.countBlock {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.countBtn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #fff;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.minus,
+.plus {
+  border: 2px solid #fe5f1e;
+  color: #fe5f1e;
+}
+
+.minus:hover,
+.plus:hover {
+  background: #fe5f1e;
+  color: #fff;
+}
+
+.count {
+  min-width: 12px;
+  font-size: 22px;
+  color: #181818;
+}
+
+.price {
+  min-width: 90px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #181818;
+}
+
+.removeBtn {
+  width: 32px;
+  height: 32px;
+  border: 2px solid #d7d7d7;
+  border-radius: 50%;
+  background: #fff;
+  color: #d0d0d0;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.removeBtn:hover {
+  border-color: #bdbdbd;
+  color: #9f9f9f;
+}
+
+.cartBottom {
+  padding-top: 40px;
+}
+
+.details {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 40px;
+  font-size: 22px;
+  color: #181818;
+}
+
+.totalPrice {
+  color: #fe5f1e;
+}
+
+.bottomButtons {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.button {
+  height: 55px;
+  padding: 0 32px;
+  border-radius: 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.backBtn {
+  border: 1px solid #d3d3d3;
+  color: #cacaca;
+  background: transparent;
+}
+
+.backBtn:hover {
+  border-color: #bdbdbd;
+  color: #9f9f9f;
+}
+
+.payBtn {
+  border: none;
+  background: #3b1c1c;
+  color: #fff;
+}
+
+.payBtn:hover {
+  background: #3b1c1c;
+}
+
+@media (max-width: 900px) {
+  .item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .itemActions {
+    width: 100%;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  .details {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .bottomButtons {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+
+  .button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .title {
+    font-size: 26px;
+  }
+
+  .cartTop {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .itemInfo {
+    min-width: auto;
+    align-items: flex-start;
+  }
+
+  .itemTitle {
+    font-size: 18px;
+  }
+
+  .itemDesc {
+    font-size: 15px;
+  }
+
+  .itemActions {
+    flex-wrap: wrap;
+  }
+
+  .price,
+  .count {
+    font-size: 18px;
+  }
+
+  .details {
+    font-size: 18px;
+  }
+}
+
+.wrapperDesc {
+  display: flex;
+  gap: 5px;
+}
+
+.empty {
+  text-align: center;
+  h3 {
+    font-size: 34px;
+  }
+}

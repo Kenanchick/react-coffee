@@ -1,0 +1,29 @@
+.container {
+  width: 1250px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.wrapper {
+  max-width: 1400px;
+  margin: 50px auto;
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.content {
+  display: flex;
+  justify-content: center;
+}
+
+.content__top {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  padding-right: 105px;
+}
+
+.content__title {
+  margin-bottom: 10px;
+}

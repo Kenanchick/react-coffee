@@ -1,0 +1,104 @@
+{
+  "coffees": [
+    {
+      "id": 1,
+      "imageUrl": "https://media.dodostatic.net/image/r:292x292/0199864654447319847e41eb6b656ec9.avif",
+      "name": "Айс капучино",
+      "types": [0, 1],
+      "sizes": ["S", "M", "L"],
+      "price": 239,
+      "category": 2,
+      "rating": 8
+    },
+    {
+      "id": 2,
+      "imageUrl": "https://media.dodostatic.net/image/r:292x292/01995c21fa247222a0e435d8924a73f6.avif",
+      "name": "Латте Темный лес",
+      "types": [0, 1],
+      "sizes": ["S", "M", "L"],
+      "price": 199,
+      "category": 3,
+      "rating": 9
+    },
+    {
+      "id": 3,
+      "imageUrl": "https://media.dodostatic.net/image/r:292x292/01998643d08072eb8dec77eeca378a50.avif",
+      "name": "Карамельный капучино",
+      "types": [0, 1],
+      "sizes": ["S", "M", "L"],
+      "price": 199,
+      "category": 2,
+      "rating": 7
+    },
+    {
+      "id": 4,
+      "imageUrl": "https://media.dodostatic.net/image/r:292x292/01998642911c798ca1235e655ad191d0.avif",
+      "name": "Кофе Ореховый латте",
+      "types": [0, 1],
+      "sizes": ["S", "M", "L"],
+      "price": 199,
+      "category": 3,
+      "rating": 8
+    },
+    {
+      "id": 5,
+      "imageUrl": "https://media.dodostatic.net/image/r:292x292/0199864186a476df9937a053d065344b.avif",
+      "name": "Кофе Кокосовый латте",
+      "types": [0, 1],
+      "sizes": ["S", "M", "L"],
+      "price": 199,
+      "category": 3,
+      "rating": 6
+    },
+    {
+      "id": 6,
+      "imageUrl": "https://media.dodostatic.net/image/r:292x292/019840b6488170018dd640026aea9961.avif",
+      "name": "Кофе Капучино",
+      "types": [0, 1],
+      "sizes": ["S", "M", "L"],
+      "price": 199,
+      "category": 2,
+      "rating": 10
+    },
+    {
+      "id": 7,
+      "imageUrl": "https://media.dodostatic.net/image/r:292x292/01982280dc9a778c941ba53768d94882.avif",
+      "name": "Кофе Латте",
+      "types": [0, 1],
+      "sizes": ["S", "M", "L"],
+      "price": 199,
+      "category": 3,
+      "rating": 9
+    },
+    {
+      "id": 8,
+      "imageUrl": "https://media.dodostatic.net/image/r:292x292/0198227e7bd6747dba99b60e75697c75.avif",
+      "name": "Кофе Американо",
+      "types": [0, 1],
+      "sizes": ["S", "M", "L"],
+      "price": 159,
+      "category": 0,
+      "rating": 7
+    },
+    {
+      "id": 9,
+      "imageUrl": "https://media.dodostatic.net/image/r:292x292/0198227e7bd6747dba99b60e75697c75.avif",
+      "name": "Американо lite",
+      "types": [0, 1],
+      "sizes": ["S", "M", "L"],
+      "price": 210,
+      "category": 1,
+      "rating": 10
+    },
+    {
+      "id": 10,
+      "imageUrl": "https://media.dodostatic.net/image/r:292x292/0198228137be72d0a399945b32057515.avif",
+      "name": "Флэт уайт",
+      "types": [0, 1],
+      "sizes": ["S", "M", "L"],
+      "price": 179,
+      "category": 4,
+      "rating": 9
+    }
+  ]
+}

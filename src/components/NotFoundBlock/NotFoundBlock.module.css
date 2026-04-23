@@ -1,0 +1,14 @@
+.root {
+  text-align: center;
+  padding: 100px;
+  margin: 0 auto;
+
+  h1 {
+    font-size: 48px;
+    font-weight: extra-bold;
+  }
+
+  span {
+    font-size: 64px;
+  }
+}
